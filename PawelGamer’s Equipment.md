@@ -31,7 +31,9 @@
 
 ## **Speakers: [Creative T3250W](https://www.x-kom.pl/p/212634-glosniki-komputerowe-creative-21-t3250w.html)**
 
-## **Headphones: [SteelSeries Arctis Nova 3](https://www.mediaexpert.pl/komputery-i-tablety/sluchawki-i-glosniki-komputerowe/sluchawki-z-mikrofonem/sluchawki-steelseries-arctis-nova-3-czarny)**
+## **Headphones: 
+- [SteelSeries Arctis Nova 3](https://www.mediaexpert.pl/komputery-i-tablety/sluchawki-i-glosniki-komputerowe/sluchawki-z-mikrofonem/sluchawki-steelseries-arctis-nova-3-czarny)**
+- [Moondrop CHU II](https://amzn.eu/d/0eLVo7sG)**
 
 ## **Microphone: [Novox NC-1](https://audiotop.pl/pl/p/Mikrofon-pojemnosciowy-Novox-NC-1-Czarny-statyw-pop-filtr/2833)** or headset mic
 
